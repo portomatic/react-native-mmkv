@@ -60,7 +60,7 @@ env:
 jobs:
   harness_ios_new:
     name: Harness iOS (new architecture)
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     steps:
       - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
